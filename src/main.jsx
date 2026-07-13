@@ -1,0 +1,11 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import PiezaList from './components/PiezaList'
+import 'bootstrap/dist/css/bootstrap.min.css'
+import 'bootstrap-icons/font/bootstrap-icons.css'
+import  './components/theme.css'
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <PiezaList />
+  </StrictMode>,
+)

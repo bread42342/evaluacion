@@ -1,0 +1,37 @@
+
+:root {
+  --bs-primary: #fd7e14;
+  --bs-primary-rgb: 253, 126, 20;
+}
+
+
+.btn-primary {
+  --bs-btn-bg: #fd7e14;
+  --bs-btn-border-color: #fd7e14;
+  --bs-btn-hover-bg: #e8590c;
+  --bs-btn-hover-border-color: #dc4f0a;
+  --bs-btn-active-bg: #d9480f;
+  --bs-btn-active-border-color: #cc430e;
+  --bs-btn-disabled-bg: #fd7e14;
+  --bs-btn-disabled-border-color: #fd7e14;
+  --bs-btn-focus-shadow-rgb: 253, 143, 51;
+}
+
+.table-primary {
+  --bs-table-color: #000;
+  --bs-table-bg: #ffe5d0;
+  --bs-table-border-color: #e0c4a8;
+  --bs-table-striped-bg: #ffdcc0;
+  --bs-table-striped-color: #000;
+  --bs-table-active-bg: #ffd1ac;
+  --bs-table-active-color: #000;
+  --bs-table-hover-bg: #ffd8b8;
+  --bs-table-hover-color: #000;
+}
+
+
+.pagination {
+  --bs-pagination-active-bg: #fd7e14;
+  --bs-pagination-active-border-color: #fd7e14;
+  --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(253, 126, 20, 0.25);
+}
